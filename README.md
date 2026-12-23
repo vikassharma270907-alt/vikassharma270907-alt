@@ -1,19 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Vikas Sharma. AI systems engineer, JEC Jabalpur. I build deterministic AI systems that ship. 30+ public repositories, 10+ shipped hackathon builds, 53/53 tests on KohraRelay AWS.">
-</picture>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vikassharma270907-alt"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=vikassharma270907-alt&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=vikassharma270907-alt&mode=dark&v=2026-11-11" width="100%" alt="Vikas Sharma's repositories as a metro map, one line per language" />
+</picture></a>
 
-<br><br>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-Undergraduate in Electrical Engineering at Jabalpur Engineering College, building deterministic AI agents, policy guardrails, and full-stack developer tools.
 I like systems where the boundaries are verified in code, not left to an LLM guess.
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
-  <img src="assets/record-light.svg" width="100%" alt="Record. 01: KohraRelay, Serverless AWS winter-fog train rescue. 02: PolicyGuard-4B, Bilingual policy and injection guardrail. 03: CampusHire Relay, Dual-process auditable agent workflow. 04: KiranaVaani, Noise-robust Hinglish voice assistant. 05: Airlock and BeyondFlow, Deterministic CI/CD and treasury guardrails. 06: B.Tech Electrical Engineering, JEC Jabalpur.">
-</picture>
 
 <br><br>
 
@@ -58,40 +50,8 @@ I like systems where the boundaries are verified in code, not left to an LLM gue
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-  <img src="assets/work-light.svg" width="100%" alt="Work: selected systems and shipped builds.">
-</picture>
-
-**[SiteLedger](https://github.com/vikassharma270907-alt/siteledger)** &nbsp;<sub>Python · FastAPI · React · MCP · CPM</sub><br>
-A deterministic construction-delivery workbench that turns cited document evidence into CSI compliance checks and CPM schedule-impact calculations. [Live ↗](https://siteledger-api.onrender.com/)
-
-**[Q-FRONTIER](https://github.com/vikassharma270907-alt/q-frontier)** &nbsp;<sub>Python · FastAPI · React · QAOA · Qiskit Aer</sub><br>
-An auditable hybrid portfolio-optimization workbench benchmarking simulated quantum circuits against exact and classical heuristic baselines. [Live ↗](https://q-frontier.onrender.com/)
-
-**[KohraRelay](https://github.com/vikassharma270907-alt/kohrarelay)** &nbsp;<sub>AWS Lambda · Cedar · Strands Agents · Polly · Step Functions</sub><br>
-A serverless train-rescue workflow combines fog-aware risk decisions, fail-closed Cedar policy, and bilingual Polly family briefs. [Live ↗](https://main.d63d1fshq3nyp.amplifyapp.com)
-
-**[PolicyGuard-4B](https://github.com/vikassharma270907-alt/policyguard-4b)** &nbsp;<sub>Python · Qwen3.5-4B · LoRA · Hugging Face</sub><br>
-Fine-tunes Qwen3.5-4B into a bilingual English/Hinglish policy and prompt-injection guardrail for governed tool-call execution.
-
-**[CampusHire Relay](https://github.com/vikassharma270907-alt/switch-campushire-relay)** &nbsp;<sub>Python · Switch AI · Laya · PostgreSQL RLS</sub><br>
-Combines a local reflex gate with multi-agent placement operations, human approvals, and auditable team workflows. [Live ↗](https://switch-campushire-relay.vercel.app/)
-
-**[Airlock](https://github.com/vikassharma270907-alt/airlock-guardrails)** &nbsp;<sub>Python · Deterministic CI/CD · Governance</sub><br>
-Deterministic checks and supervised approvals bound autonomous coding agents in CI/CD pipelines. [Live ↗](https://airlock-guardrails.vercel.app/#playground)
-
-**[BeyondFlow](https://github.com/vikassharma270907-alt/flowguard-treasury)** &nbsp;<sub>JavaScript · MCP · ArmorIQ · Vercel</sub><br>
-ArmorIQ governs an autonomous voice agent's MCP tool calls before they reach treasury sandbox services. [Live ↗](https://flowguard-treasury.vercel.app)
-
-**[EthnoKG](https://github.com/vikassharma270907-alt/EthnoKG)** &nbsp;<sub>TypeScript · React · FastAPI · SQLAlchemy</sub><br>
-Pairs a React research dashboard with FastAPI and SQLAlchemy evidence workflows linking traditional knowledge to traceable scientific sources. [Live ↗](https://ethnokg-platform.onrender.com)
-
-**[KiranaVaani](https://github.com/vikassharma270907-alt/kiranavaani)** &nbsp;<sub>Python · FastAPI · React · Gnani.ai Speech AI</sub><br>
-A Hinglish grocery voice assistant combines speech recognition, catalogue matching, and spoken order confirmations. [Live ↗](https://kiranavaani.onrender.com/)
-
-**[TorqueLock AR](https://github.com/vikassharma270907-alt/loci-lens)** &nbsp;<sub>TypeScript · Snap SPECS · Lens Studio</sub><br>
-A spatial-learning and procedural training coach with a decoupled TypeScript domain engine and interactive browser simulator. [Simulator ↗](https://loci-lens.vercel.app)
+<a href="https://github.com/vikassharma270907-alt/airlock-guardrails"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=0&r=airlock-guardrails&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=0&r=airlock-guardrails&mode=dark&v=2026-11-11" width="49%" alt="airlock-guardrails: Airlock: Deterministic CI/CD Guardrails &amp; Supervised Governance for AI Coding Agents (GitLab Transcend Hackathon)" /></picture></a> <a href="https://github.com/vikassharma270907-alt/verifynow"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=1&r=verifynow&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=1&r=verifynow&mode=dark&v=2026-11-11" width="49%" alt="verifynow: check my project" /></picture></a>
+<a href="https://github.com/vikassharma270907-alt/wisprflow-india-challenge"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=2&r=wisprflow-india-challenge&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=2&r=wisprflow-india-challenge&mode=dark&v=2026-11-11" width="49%" alt="wisprflow-india-challenge: " /></picture></a> <a href="https://github.com/vikassharma270907-alt/EthnoKG"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=3&r=EthnoKG&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=vikassharma270907-alt&i=3&r=EthnoKG&mode=dark&v=2026-11-11" width="49%" alt="EthnoKG: EthnoKG: Turning Traditional Knowledge into Traceable Scientific Evidence (EthnoHack 2026)" /></picture></a>
 
 <br>
 
