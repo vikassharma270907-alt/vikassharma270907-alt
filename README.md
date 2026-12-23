@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Vikas Sharma. AI systems engineer, JEC Jabalpur. I build deterministic AI systems that ship. 30+ public repositories, 10+ shipped hackathon builds, 53/53 tests on KohraRelay AWS.">
-</picture>
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:7C3AED&height=210&section=header&text=Vikas%20Sharma&fontColor=ffffff&fontSize=40&fontAlignY=36&desc=AI%20%7C%20Full-Stack%20%7C%20Developer%20Tools&descAlignY=58&descSize=17&animation=fadeIn)
 
 <br><br>
 
