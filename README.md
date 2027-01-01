@@ -1,10 +1,3 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vikassharma270907-alt"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=vikassharma270907-alt&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=vikassharma270907-alt&mode=dark&v=2026-11-11" width="100%" alt="Vikas Sharma's repositories as a metro map, one line per language" />
-</picture></a>
-
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
-
 I like systems where the boundaries are verified in code, not left to an LLM guess.
 
 <br><br>
